@@ -3,7 +3,6 @@ import Login from './Login';
 import ItemList from './ItemList';
 
 function App() {
-  // localStorage nundi token check chesthunnam
   const [token, setToken] = useState(localStorage.getItem('token'));
   const [userId, setUserId] = useState(localStorage.getItem('userId'));
 
